@@ -1,0 +1,8 @@
+{
+  "name": "SAYORI — Botanical Skincare Rituals",
+  "description": "Thoughtfully crafted botanical skincare designed to simplify your daily ritual, nourish your skin with intention, and reveal a naturally healthy radiance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
